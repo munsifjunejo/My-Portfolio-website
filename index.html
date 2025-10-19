@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/9775d4766b.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="./assets/20250824_110713.png" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+    
+            
+            <div class="header-text">
+                <p>Modern Web/App Developer</p>
+                <h1>Hi, I'm <span>Munsif Ali</span></h1>
+            </div>
+        </div>
+    </div>
+    <!-- ----------------about-------------- -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="./assets/1732374480506.jpg" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Hi, I’m Munsif Ali, a Frontend Developer with a strong foundation in HTML, CSS, and JavaScript.
+                        I specialize in creating clean, responsive, and user-friendly web interfaces.
+                        My focus is on building modern websites that not only look great but also deliver smooth user
+                        experiences.
+                        I’m continuously improving my skills and exploring advanced JavaScript and frontend frameworks
+                        to stay updated with the latest trends in web development.</p>
+                        <div class="tab-titles">
+                            <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                            <p class="tab-links"  onclick="opentab('Experience')">Experience</p>
+                            <p class="tab-links"  onclick="opentab('Education')">Education</p>
+                        </div>
+                        <div class="tab-content active-tab" id="skills">
+                            <ul>
+                                <li><span>UI/UX</span><br>Designing Web/App Interfaces</li>
+                                <li><span>Web Development</span><br>Web App Development</li>
+                                <li><span>Github & Git</span><br>Command On version controll</li>
+                                <li><span>Bootstrap</span><br>Command On bootstrap</li>
+                            </ul>
+                        </div>
+
+                         <div class="tab-content" id="Experience">
+                            <ul>
+                                <li><span>Self-Made-Projects</span></li>
+                                <li><span>Amazon Clone</span><br>Built an Amazon e-commerce clone using HTML, CSS, and JavaScript.
+
+Designed homepage, product listings, and responsive navigation bar.
+
+Added cart UI design and styled buttons similar to real Amazon.
+
+Practiced responsive design & layout structuring for all devices.</li>
+                                <li><span>Netflix Clone</span><br>Built a responsive clone of Netflix homepage using HTML, CSS, and JavaScript.
+
+Added email subscription form with validations.
+
+Practiced clean code and responsive design techniques</li>
+                                <li><span>Apple Clone</span><br>Developed a fully responsive clone of Apple’s official website using HTML, CSS, and JavaScript.
+
+Implemented clean UI design with animations, hover effects, and modern layouts.
+
+Practiced mobile-first design to ensure cross-device compatibility.
+
+Improved understanding of frontend development best practices.</li>
+
+ <li><span>Resume Checker</span><br>Developed a fully responsive of Resume Checker part of hiring mine  official website using HTML, CSS, and JavaScript.
+
+Implemented clean UI design with animations, hover effects, and modern layouts.
+
+Practiced mobile-first design to ensure cross-device compatibility.
+
+Improved understanding of frontend development best practice.</li>
+                            </ul>
+                        </div>
+
+                         <div class="tab-content" id="Education">
+                            <ul>
+                                <li><span>Bachelor of Science in Computer Science(Present)</span><br>SMI University Karachi</li>
+                                <li><span>Intermediate in Pre-Medical</span><br>Degree College Larkana</li>
+                                <li><span>Matriculation in Science</span><br>Govt High School Madeji</li>
+                                <li><span>Web/App Development Course</span><br>Zaitoon Ashraf IT Park Campus of Saylani Mass IT Center Karachi</li>
+                                 <li><span>Full stack Development Course</span><br>Coursera Academy by Amazon</li>
+                            </ul>
+                            </ul>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- -----------------Services------------------ -->
+     <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Development</h2>
+                    <p>"I create modern, responsive, and user-friendly website designs that focus on clean layouts, smooth user experience, and mobile compatibility. My goal is to bring creative ideas into attractive designs that perfectly match your brand."</p>
+                    <a href="#">Learn more</a>
+                </div>
+
+                  <div>
+                    <i class="fa-solid fa-crop-simple"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>"I design clean and user-friendly interfaces that focus on simplicity, usability, and a smooth user experience. My goal is to make websites and apps not only look great but also easy to use on every device."</p>
+                    <a href="#">Learn more</a>
+                </div>
+
+                  <div>
+                    <i class="fa-brands fa-app-store"></i>
+                    <h2>App Design</h2>
+                    <p>"I create modern and responsive app designs with clean layouts and intuitive interfaces. My focus is on delivering smooth navigation and user-friendly experiences that make apps both attractive and easy to use."</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+     </div>
+     <!-- ------------------portfolio------------------ -->
+      <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="./assets/work-3.png" alt="">
+                     <div class="layer">
+                        <h3>Online Shopping App</h3>
+                        <p>A clean and responsive shopping app design that makes browsing and purchasing products simple, fast, and user-friendly.<br>Download it from PlayStore.</world></p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                 <div class="work">
+                    <img src="./assets/work-2.png" alt="">
+                     <div class="layer">
+                        <h3>Music App</h3>
+                        <p>A modern music app interface designed with a clean layout and smooth controls, focusing on user-friendly navigation and engaging experience.<br>Download it from PlayStore.</world></p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                 <div class="work">
+                    <img src="./assets/work-1.png" alt="">
+                    <div class="layer">
+                        <h3>Social Media App</h3>
+                        <p>The app connets you to the talentend People around the world.<br>Download it from PlayStore.</world></p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+      </div>
+      <!-- -----------------contact---------- -->
+       <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i> munsifalijunejo489@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i> 03103400299</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1YMcR3q7gt/"><i class="fa-brands fa-facebook"></i></a>
+                        <a href=""><i class="fa-brands fa-github"></i></a>
+                        <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://www.linkedin.com/in/munsif-ali-435087330"><i class="fa-brands fa-square-linkedin"></i></a>
+                    </div>
+                    <a href="assets/Blue and Violet Duotone Engineering Resume.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                 <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                 </div>
+            </div>
+        </div>
+        <div class="copyright">
+             <p>© 2025 Munsif Ali. All rights reserved.</p>
+        </div>
+       </div>
+
+    <script src="script.js"></script>
+    <script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbzzJEnuYwFXjy52NC60L3YNanPMxMhaWqrrqbHFlqTe1wBVBtK254mhFEcNzdEGsUSH/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML = "Message sent successfully"
+        setTimeout(function(){
+            msg.innerHTML = ""
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+</body>
+
+</html>
